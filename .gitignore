@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+
+# Local drafts (not for public push yet)
+assets/README.local.md
+docs/pitch-deck-outline.local.md
+
+# Media placeholders (add later, after anonymization)
+assets/screens/
+assets/mockups/
+
